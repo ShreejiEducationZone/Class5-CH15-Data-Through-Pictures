@@ -1,0 +1,8 @@
+{
+  "name": "Ch 15 Data Through Pictures",
+  "description": "Imported from GitHub: ShreejiEducationZone/We-the-Travellers-I",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
